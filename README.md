@@ -4,7 +4,7 @@
 Email Me 👉 ✉️ **saptarshimondal1428@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🌱 **I’m currently learning:** SOC Analyst L1
-- 💬 **Ask me about:** Job, Tech Support
+- 💬 **Ask me about:** SOC ,Cloud Security, Tech Support
 - 📫 **How to reach me:** saptarshimondal1428@gmail.com
 - 😄 **Pronouns:** Saptarshi Mondal
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
